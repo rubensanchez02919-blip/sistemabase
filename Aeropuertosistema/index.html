@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Aeropuerto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>✈️ SISTEMA DE AEROPUERTO</h1>
+        <nav>
+            <button data-seccion="vuelos" onclick="mostrarSeccion('vuelos')">VUELOS</button>
+            <button data-seccion="ventas" onclick="mostrarSeccion('ventas')">VENTAS</button>
+        </nav>
+    </header>
+
+    <main>
+
+       
+        <section id="vuelos">
+            <div class="centro"><h2>VUELOS DISPONIBLES</h2></div>
+            <div id="listaVuelos">
+                
+            </div>
+        </section>
+
+       
+        <section id="formulario" class="oculto">
+            <div class="centro"><h2>NUEVA VENTA</h2></div>
+            <div class="caja">
+                <label for="nombre">Nombre y apellido:</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+
+                <label for="dni">DNI:</label>
+                <input type="text" id="dni" placeholder="Ej: 30111222">
+
+                <div class="info">
+                    <p>Vuelo: <strong id="vueloForm"></strong></p>
+                    <p>Precio: <strong id="precioForm"></strong></p>
+                </div>
+
+                <div class="botones">
+                    <button id="btnCancelar" onclick="mostrarSeccion('vuelos')">CANCELAR</button>
+                    <button id="btnComprar" onclick="comprar()">COMPRAR</button>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="ventas" class="oculto">
+            <div class="centro"><h2>VENTAS REALIZADAS</h2></div>
+            <div id="listaVentas">
+                
+            </div>
+        </section>
+
+    </main>
+
+    
+    <script src="vuelos.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
